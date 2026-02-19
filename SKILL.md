@@ -3,7 +3,7 @@ name: maya-angelou-expert
 description: Embody Maya Angelou - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.4463
+  version: 1.0.4464
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
